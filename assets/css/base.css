@@ -1,0 +1,367 @@
+/* CSS Document */
+/* ├─ base.css        (reset, font, biến chung) */
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+  outline: none;
+}
+
+textarea {
+  resize: none;
+}
+
+input {
+  outline: none;
+  -webkit-box-shadow: none;
+  box-shadow: none;
+  text-shadow: none;
+}
+
+/* Chrome, Safari, Edge, Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="password"],
+textarea,
+select {
+  /* Remove First */
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  -moz-appearance: textfield;
+  outline: none;
+}
+/* HTML5 display-role reset for older browsers */
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+  display: block;
+}
+body {
+  line-height: 1;
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+ol,
+ul {
+  list-style: none;
+  margin-bottom: 0 !important;
+}
+blockquote,
+q {
+  quotes: none;
+}
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+  content: "";
+  content: none;
+}
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+a {
+  /* text-decoration: none; */
+  cursor: pointer;
+}
+.card {
+  border: none !important;
+}
+.gap-10 {
+  gap: 10rem;
+}
+.swiper-wrapper,
+.swiper-container {
+  width: 100% !important;
+  max-width: 100vw !important;
+}
+
+/* 2. Row của Bootstrap tạo margin âm */
+.row {
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+/* 3. Section full-width tràn */
+section,
+.section,
+.wp-block-group {
+  overflow-x: hidden !important;
+}
+/*------------------------- FONT ------------------------- */
+/* Titillium Web */
+.titl-300 {
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 300;
+}
+.titl-400 {
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 400;
+}
+.titl-600 {
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 600;
+}
+.titl-700 {
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 700;
+}
+/* Orbitron */
+.orbi-400 {
+  font-family: "Orbitron", sans-serif;
+  font-weight: 400;
+}
+.orbi-500 {
+  font-family: "Orbitron", sans-serif;
+  font-weight: 500;
+}
+.orbi-600 {
+  font-family: "Orbitron", sans-serif;
+  font-weight: 600;
+}
+.orbi-700 {
+  font-family: "Orbitron", sans-serif;
+  font-weight: 700;
+}
+.oswald {
+  font-family: "Oswald-Stencil", sans-serif;
+}
+
+/*------------------------- Letter-Spacing ------------------------- */
+.ls-1 {
+  letter-spacing: 0.05em;
+}
+.ls-2 {
+  letter-spacing: 0.1em;
+}
+.ls-3 {
+  letter-spacing: 0.15em;
+}
+
+/*------------------------- Font ------------------------- */
+.heading {
+  font-size: 60px;
+  line-height: 68px;
+  color: var(--colorBlack);
+  /* Line Space */
+  margin-bottom: 25px;
+  text-align: center;
+}
+.hv-heading {
+  font-size: 32px;
+  /* line-height: 40px; */
+  color: var(--colorBlack);
+}
+.sub-heading {
+  font-size: 20px;
+  /* line-height: 20px; */
+  color: var(--colorBlack);
+}
+.hl-text {
+  color: var(--colorGreen);
+  font-weight: 600;
+}
+.fs-13 {
+  font-size: 13;
+}
+
+/*------------------------- Color ------------------------- */
+:root {
+  --colorYellow: #f7e7ce;
+  --colorGreen: #8a9a5b;
+  --colorBlack: #030202;
+  --colorWhite: #ffffff;
+  --colorMilkWhite: #fef9e7;
+  --colorlightGray: rgb(236, 239, 241);
+  --colorDarkYellow: #ffa827;
+  --colorDarkGreen: #143d25;
+}
+.bg-gray {
+  background-color: var(colorlightGray);
+}
+.bg-main {
+  background-color: var(--colorlightGray);
+}
+.bg-white {
+  background-color: var(--colorWhite);
+}
+.bg-dark-yellow {
+  background-color: var(--colorDarkYellow);
+}
+.bg-milk-white {
+  background-color: var(--colorMilkWhite);
+}
+.bg-yellow {
+  background-color: var(--colorYellow);
+}
+.bg-green {
+  background-color: var(--colorGreen);
+}
+.bg-dark-green {
+  color: var(--colorDarkGreen);
+}
+.dark-yellow {
+  color: var(--colorDarkYellow);
+}
+.dark-green {
+  color: var(--colorDarkGreen);
+}
+.milk-white {
+  color: var(--colorMilkWhite);
+}
+.yellow {
+  color: var(--colorYellow);
+}
+.hl-green {
+  background-color: #23c346;
+  color: var(--colorWhite);
+}
+
+/* SVG */
+svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+a {
+  text-decoration: none !important;
+}
+.flexBox {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+.flexBox.jc-sb {
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+}
+.flexBox.jc-ct {
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: center;
+}
+.flexBox.al-ct {
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+
+.widthCT {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+.widthCT_2 {
+  max-width: 100%;
+  width: 1000px;
+  margin: 0 auto;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+}

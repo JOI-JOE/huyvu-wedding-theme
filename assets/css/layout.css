@@ -1,0 +1,408 @@
+/* HEADER */
+/* ---------------------------------------------------------------- */
+.noti-page {
+  position: absolute;
+  background: #222222;
+  width: 100%;
+  top: -72px;
+  left: 0;
+  z-index: 9999;
+  transition: 0.15s ease;
+}
+.noti-page .close-noti {
+  display: flex;
+  width: 40px;
+  height: 36px;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  z-index: 2;
+  right: 0;
+  top: 0;
+}
+.noti-page .close-noti svg {
+  width: 16px;
+}
+.noti-page .text-link {
+  text-align: center;
+  height: 36px;
+  position: relative;
+  z-index: 1;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 14px;
+  line-height: 18px;
+  text-transform: uppercase;
+  color: var(--colorWhite);
+}
+.noti-page .text-link:hover {
+  text-decoration: underline !important;
+}
+@media screen and (max-width: 768px) {
+  .noti-page .text-link {
+    font-size: 10px;
+    line-height: 16px;
+  }
+}
+
+.td-header {
+  position: sticky;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 9999;
+  padding: 0 30px;
+  box-sizing: border-box;
+  transition: 0.15s ease;
+  background: transparent;
+}
+.td-header.is-sticky {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.td-header .header-content {
+  width: 1380px;
+  max-width: 100%;
+  margin: 0 auto;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+  padding: 5px 0;
+}
+.td-header .td-logo {
+  /* width: 300px; */
+  display: block;
+  -ms-flex-negative: 0;
+  flex-shrink: 0;
+}
+.td-header.bg-active {
+  background-color: var(--colorWhite);
+}
+.td-header .list-content-inside {
+  display: flex;
+  flex-grow: 1;
+  justify-content: flex-end;
+}
+
+.td-header .list-link {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+.td-header .link-nav {
+  font-size: 15px;
+  line-height: 42px;
+  display: block;
+  text-transform: uppercase;
+  color: #000000;
+}
+.td-header .link-nav:hover,
+.td-header .link-nav.active {
+  color: var(--colorGreen);
+}
+
+/* End loading theme */
+@media (max-width: 768px) {
+  .td-home__wrapper {
+    width: 100%;
+    max-width: 100%;
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+/*-------------------------- Header --------------------------*/
+/* Booking Popup */
+.bookingPopup {
+  border-radius: 10px;
+  font-size: 16px;
+  line-height: 19px;
+  display: inline-flex;
+  color: #000000;
+  flex-shrink: 0;
+  margin-left: 25px;
+  border-radius: 50%;
+  padding: 10px;
+  transition: 0.15s ease;
+}
+.bookingPopup:hover {
+  background: #dad8d8;
+}
+@media screen and (max-width: 768px) {
+  .noti-page {
+    top: -104px;
+  }
+  .td-header {
+    padding: 0 20px;
+    position: fixed;
+  }
+
+  .td-header.expanded .src-btn i:nth-child(1) {
+    top: 11px;
+    -webkit-transform: rotate(45deg);
+    transform: rotate(45deg);
+  }
+  .td-header.expanded .src-btn i:nth-child(2) {
+    width: 0;
+  }
+  .td-header.expanded .src-btn i:nth-child(3) {
+    width: 100%;
+    top: 11px;
+    transform: rotate(-45deg);
+  }
+
+  .td-header .src-btn {
+    display: block;
+    width: 24px;
+    height: 24px;
+    position: relative;
+    -ms-flex-negative: 0;
+    flex-shrink: 0;
+    margin-right: 15px;
+  }
+
+  .td-header .src-btn i {
+    width: 100%;
+    height: 2px;
+    display: block;
+    position: absolute;
+    background: #000000;
+    left: 0;
+    -webkit-transition: 0.15s ease;
+    transition: 0.15s ease;
+  }
+  .td-header .src-btn i:nth-child(1) {
+    top: 4px;
+  }
+  .td-header .src-btn i:nth-child(2) {
+    top: 11px;
+  }
+  .td-header .src-btn i:nth-child(3) {
+    width: 12px;
+    top: 18px;
+  }
+
+  .td-header.expanded .list-content-inside {
+    top: 80px;
+  }
+
+  .td-header .td-logo {
+    width: 156px;
+    margin-right: auto;
+    margin-left: 0;
+  }
+
+  .td-header .textBox {
+    display: none;
+  }
+
+  .td-header .list-content-inside {
+    position: fixed;
+    -webkit-box-pack: start;
+    -ms-flex-pack: start;
+    justify-content: flex-start;
+    width: 100vw;
+    min-height: calc(100vh - 80px);
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    top: calc(-100vh - 80px);
+    padding: 30px 20px;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    background: var(--colorGreen);
+    left: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    -webkit-transition: 0.3s ease;
+    transition: 0.3s ease;
+  }
+  .td-header .list-link {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .td-header .link-nav {
+    font-size: 18px;
+  }
+  .td-header .call-btn {
+    display: block;
+    width: 32px;
+    margin-left: auto;
+  }
+  .td-header .bookingPopup {
+    font-size: 16px;
+    line-height: 15px;
+    padding: 6px 10px;
+    border-radius: 5px;
+    margin-left: 10px;
+  }
+
+  .td-wrapper.active-noti .td-header.expanded .list-content-inside {
+    top: 92px;
+  }
+}
+/*-------------------------- End Header --------------------------*/
+
+.td-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  transition: 0.15s;
+}
+/* Function close notification */
+.td-wrapper.active-noti .td-header {
+  top: 36px;
+}
+.td-wrapper.active-noti .tagBox {
+  top: 120px;
+}
+.td-wrapper.active-noti .noti-page {
+  top: -36px;
+}
+.td-content-wrapper {
+  margin-bottom: auto;
+}
+/* end close notification */
+
+/* footer */
+.hv-footer {
+  border-top: 1px solid gainsboro;
+  background: var(--colorWhite);
+  padding: 0 30px;
+  position: relative;
+  z-index: 11;
+}
+.hv-footer .footer-content {
+  display: flex;
+  padding: 35px 0;
+  gap: 108px;
+  position: relative;
+}
+.hv-footer .footer-left {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-negative: 0;
+  flex-shrink: 0;
+  gap: 90px;
+}
+.hv-footer .footer-right {
+  padding-top: 10px;
+  -webkit-box-flex: 1;
+  -ms-flex-positive: 1;
+  flex-grow: 1;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+}
+.hv-footer .infoBox {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  gap: 18px;
+}
+.hv-footer .type {
+  font-size: 14px;
+  line-height: 150%;
+  font-family: PlusJaS-Medium;
+  display: block;
+  color: #ffffff;
+}
+.hv-footer .type-text {
+  font-size: 14px;
+  line-height: 150%;
+  font-family: PlusJaS-Medium;
+  display: block;
+  color: #ffa827;
+}
+.hv-footer .list-social {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 10px;
+  margin-bottom: 13px;
+}
+.hv-footer .credit {
+  font-size: 14px;
+  line-height: 150%;
+  font-family: PlusJaS-Medium;
+  display: block;
+  color: #ffffff;
+}
+/* .hv-footer .social-link.fb {
+  background-image: url(../web_images/icn-fb.svg);
+} */
+.hv-footer .social-link {
+  display: block;
+  width: 32px;
+}
+.hv-footer .credit {
+  font-size: 14px;
+  line-height: 150%;
+  font-family: PlusJaS-Medium;
+  display: block;
+  color: #ffffff;
+}
+.hv-footer .scrollTop {
+  position: absolute;
+  top: -24px;
+  right: -5px;
+  display: block;
+  width: 48px;
+}
+@media screen and (max-width: 768px) {
+  /* Fix Footer */
+  .hv-footer {
+    padding: 0 15px;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .hv-footer .footer-content {
+    flex-direction: column;
+    gap: 30px;
+    padding: 25px 0;
+  }
+
+  .hv-footer .footer-left {
+    flex-direction: column;
+    gap: 30px;
+    width: 100%;
+  }
+
+  .hv-footer .footer-right {
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+  }
+
+  .hv-footer .scrollTop {
+    top: -20px;
+    right: 0;
+  }
+}
